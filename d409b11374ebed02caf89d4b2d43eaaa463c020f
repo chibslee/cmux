@@ -1,0 +1,46 @@
+daemon/remote/cmd/cmuxd-remote/codex.go
+  93900d5c0e01b04b 1-789
+daemon/remote/cmd/cmuxd-remote/main.go
+  93900d5c0e01b04b 316
+cmuxTests/WorkspaceRemoteConnectionTests.swift
+  93900d5c0e01b04b 179-220
+daemon/remote/cmd/cmuxd-remote/cli.go
+  93900d5c0e01b04b 127-133,164-165,783-784
+daemon/remote/cmd/cmuxd-remote/cli_test.go
+  93900d5c0e01b04b 46-67,617-632,634-657,671-771
+daemon/remote/cmd/cmuxd-remote/main_test.go
+  93900d5c0e01b04b 162,167-168,174-175
+docs/remote-daemon-spec.md
+  93900d5c0e01b04b 54
+docker.md
+  93900d5c0e01b04b 1-220
+docs/notifications.md
+  93900d5c0e01b04b 133-136
+scripts/setup.sh
+  93900d5c0e01b04b 26-28,34-78,90,95-99,108,111,113-131,134-135,140,142
+scripts/reload.sh
+  93900d5c0e01b04b 50-58
+Sources/Workspace.swift
+  93900d5c0e01b04b 3220-3221,3357,3359,3997,4601-4609,4673
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "d409b11374ebed02caf89d4b2d43eaaa463c020f",
+  "prompts": {
+    "93900d5c0e01b04b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d3ebb-7e54-7a70-b5e4-16c0f746d5d6",
+        "model": "gpt-5.4"
+      },
+      "human_author": "libo <libo@cvte.com>",
+      "messages": [],
+      "total_additions": 1350,
+      "total_deletions": 18,
+      "accepted_lines": 1350,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/d4cf9d1171801dea45cf69b0460adeb2b4dddc3c14614e3d80681cad31395458"
+    }
+  }
+}
