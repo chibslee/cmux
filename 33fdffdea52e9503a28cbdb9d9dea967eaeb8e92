@@ -1,0 +1,24 @@
+scripts/install-release-cli.sh
+  93900d5c0e01b04b 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "33fdffdea52e9503a28cbdb9d9dea967eaeb8e92",
+  "prompts": {
+    "93900d5c0e01b04b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d3ebb-7e54-7a70-b5e4-16c0f746d5d6",
+        "model": "gpt-5.4"
+      },
+      "human_author": "libo <libo@cvte.com>",
+      "messages": [],
+      "total_additions": 102,
+      "total_deletions": 5,
+      "accepted_lines": 97,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/1289c84e410cf2dc01577dec8d956c9cddf86067e08ada139f09b2cc6958179f"
+    }
+  }
+}
