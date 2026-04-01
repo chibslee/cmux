@@ -1,0 +1,32 @@
+daemon/remote/cmd/cmuxd-remote/codex.go
+  f4d9cfb2e5d326f0 10,23-28,45-46,55,86-93,108,162,198,200-201,203-211,222,243,248,285,290,301-303,379,388,397,409-410,424,431-444,466-472,474-478,490-505,508-512,515-516,518,520-522,536-582,702-712,715,720-730,732-742,757-761,777,784-788,790-849,852
+scripts/setup.sh
+  f4d9cfb2e5d326f0 50-55,89
+daemon/remote/cmd/cmuxd-remote/cli_test.go
+  f4d9cfb2e5d326f0 46-72,649,669-686,688-690,824-911
+Resources/Localizable.xcstrings
+  f4d9cfb2e5d326f0 124-140
+Sources/Workspace.swift
+  f4d9cfb2e5d326f0 3222-3234,3370,3372-3378,4016,4620-4624
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.23",
+  "base_commit_sha": "d15f69f4a0e4f222d77cb20f89f2afbdb4703c2e",
+  "prompts": {
+    "f4d9cfb2e5d326f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019d46dc-6dd0-7933-909f-19b6e6563b1d",
+        "model": "gpt-5.4"
+      },
+      "human_author": "libo <libo@cvte.com>",
+      "messages": [],
+      "total_additions": 457,
+      "total_deletions": 117,
+      "accepted_lines": 457,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/a8c349f150a1ffd33665bcbd44377bb8a84925370534e898c48935fb301d1c13"
+    }
+  }
+}
